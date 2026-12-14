@@ -1,0 +1,41 @@
+# Computes the scores twice a day and commits mood.json if it changed.
+#   00:20 UTC: after the crypto day closes
+name: Publish scores
+
+on:
+  schedule:
+    - cron: "20 0 * * *"
+    - cron: "20 13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r pipeline/requirements.txt
+      - run: python -m unittest pipeline/test_mood.py
+      - name: Compute scores
+        run: python pipeline/mood.py --out mood.json --previous mood.json
+      - name: Commit if changed
+        run: |
+          if git ls-files --error-unmatch mood.json >/dev/null 2>&1; then
+            changed=$(python -c "import json,subprocess; old=json.loads(subprocess.check_output(['git','show','HEAD:mood.json'])); new=json.load(open('mood.json')); [d.pop('generatedAt') for d in (old,new)]; print(old!=new)")
+            [ "$changed" = "True" ] || { echo "Scores unchanged"; exit 0; }
+          fi
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add mood.json
+          git commit -m "Scores $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
