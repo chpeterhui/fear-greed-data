@@ -1,5 +1,6 @@
 # Computes the scores twice a day and commits mood.json if it changed.
 #   00:20 UTC: after the crypto day closes
+#   13:20 UTC: after FRED publishes the previous US close
 name: Publish scores
 
 on:
