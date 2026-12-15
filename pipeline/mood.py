@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Computes the app's own daily Fear & Greed scores (0-100) and writes mood.json.
+"""Computes the app's own daily market mood scores (0-100) and writes mood.json.
 
 Stocks: six signals from FRED (Federal Reserve Bank of St. Louis), each compared with its own
 recent history, averaged and gently pulled toward 50.

@@ -10,7 +10,7 @@ Each score runs from 0 to 100: 0–24 Extreme Fear, 25–44 Fear, 45–55 Neutra
 **How often do they update?**
 Stocks after each US market close (published the next morning, US time). Crypto once a day after midnight UTC. Widgets check every hour.
 
-**Why is my number different from another site's fear and greed index?**
+**Why is my number different from another site's market sentiment index?**
 Market Mood calculates its own score from public market data. Other indexes use different inputs and formulas, so readings differ, usually by a few points and sometimes more.
 
 **The widget shows an old date.**
