@@ -1,27 +1,15 @@
 {
  "version": 1,
  "method": "2026.12",
- "generatedAt": "2026-12-15T05:19:38Z",
+ "generatedAt": "2026-12-15T19:37:45Z",
  "sources": [
   "FRED, Federal Reserve Bank of St. Louis",
   "Kraken"
  ],
  "stocks": {
-  "score": 17.1,
-  "asOf": "2026-12-11",
+  "score": 16.3,
+  "asOf": "2026-12-14",
   "history": [
-   {
-    "date": "2025-12-10",
-    "value": 44.2
-   },
-   {
-    "date": "2025-12-11",
-    "value": 49.3
-   },
-   {
-    "date": "2025-12-12",
-    "value": 42.6
-   },
    {
     "date": "2025-12-15",
     "value": 41.7
@@ -1021,49 +1009,53 @@
    {
     "date": "2026-12-11",
     "value": 17.1
+   },
+   {
+    "date": "2026-12-14",
+    "value": 16.3
    }
   ],
   "signals": [
    {
     "key": "momentum",
     "title": "Market momentum",
-    "score": 2.8,
-    "detail": "S&P 500 is 6.5% below its 125-day average",
+    "score": 1.8,
+    "detail": "S&P 500 is 7.6% below its 125-day average",
     "explanation": "How far the S&P 500 sits above or below its average of the last 125 trading days."
    },
    {
     "key": "strength",
     "title": "Price strength",
     "score": 0.0,
-    "detail": "S&P 500 is at 49% of its 52-week range (typically 92%)",
+    "detail": "S&P 500 is at 43% of its 52-week range (typically 92%)",
     "explanation": "Where the S&P 500 sits between its lowest and highest close of the past year, compared with where it has usually been over the last 18 months."
    },
    {
     "key": "volatility",
     "title": "Market volatility",
-    "score": 29.7,
-    "detail": "VIX 23.2 vs a 50-day average of 20.4",
+    "score": 21.7,
+    "detail": "VIX 24.6 vs a 50-day average of 20.6",
     "explanation": "Expected volatility (the VIX) compared with its own 50-day average. Higher means more fear."
    },
    {
     "key": "volcurve",
     "title": "Near-term stress",
-    "score": 18.3,
-    "detail": "1-month VIX 23.2 vs 3-month VIX 24.2",
+    "score": 12.9,
+    "detail": "1-month VIX 24.6 vs 3-month VIX 25.1",
     "explanation": "When short-term expected volatility rises above longer-term, traders are paying up for protection right now."
    },
    {
     "key": "safehaven",
     "title": "Safe haven demand",
-    "score": 2.4,
-    "detail": "Stocks trailed Treasuries by 9.1 pts over 20 days",
+    "score": 1.6,
+    "detail": "Stocks trailed Treasuries by 10.2 pts over 20 days",
     "explanation": "Stock returns minus 10-year Treasury returns over the last 20 trading days."
    },
    {
     "key": "junk",
     "title": "Junk bond demand",
-    "score": 4.0,
-    "detail": "High-yield spread 3.80% (3-month average 3.28%)",
+    "score": 3.2,
+    "detail": "High-yield spread 3.85% (3-month average 3.30%)",
     "explanation": "The extra yield investors demand to hold high-yield bonds. A wider spread means more fear."
    }
   ]
