@@ -1,14 +1,14 @@
 {
  "version": 1,
  "method": "2026.12",
- "generatedAt": "2026-12-15T19:37:45Z",
+ "generatedAt": "2026-12-16T06:39:32Z",
  "sources": [
   "FRED, Federal Reserve Bank of St. Louis",
   "Kraken"
  ],
  "stocks": {
-  "score": 16.3,
-  "asOf": "2026-12-14",
+  "score": 16.4,
+  "asOf": "2026-12-15",
   "history": [
    {
     "date": "2025-12-15",
@@ -1013,61 +1013,61 @@
    {
     "date": "2026-12-14",
     "value": 16.3
+   },
+   {
+    "date": "2026-12-15",
+    "value": 16.4
    }
   ],
   "signals": [
    {
     "key": "momentum",
     "title": "Market momentum",
-    "score": 1.8,
-    "detail": "S&P 500 is 7.6% below its 125-day average",
+    "score": 1.2,
+    "detail": "S&P 500 is 8.7% below its 125-day average",
     "explanation": "How far the S&P 500 sits above or below its average of the last 125 trading days."
    },
    {
     "key": "strength",
     "title": "Price strength",
     "score": 0.0,
-    "detail": "S&P 500 is at 43% of its 52-week range (typically 92%)",
+    "detail": "S&P 500 is at 37% of its 52-week range (typically 92%)",
     "explanation": "Where the S&P 500 sits between its lowest and highest close of the past year, compared with where it has usually been over the last 18 months."
    },
    {
     "key": "volatility",
     "title": "Market volatility",
-    "score": 21.7,
-    "detail": "VIX 24.6 vs a 50-day average of 20.6",
+    "score": 23.2,
+    "detail": "VIX 24.6 vs a 50-day average of 20.8",
     "explanation": "Expected volatility (the VIX) compared with its own 50-day average. Higher means more fear."
    },
    {
     "key": "volcurve",
     "title": "Near-term stress",
-    "score": 12.9,
+    "score": 13.0,
     "detail": "1-month VIX 24.6 vs 3-month VIX 25.1",
     "explanation": "When short-term expected volatility rises above longer-term, traders are paying up for protection right now."
    },
    {
     "key": "safehaven",
     "title": "Safe haven demand",
-    "score": 1.6,
-    "detail": "Stocks trailed Treasuries by 10.2 pts over 20 days",
+    "score": 2.4,
+    "detail": "Stocks trailed Treasuries by 9.5 pts over 20 days",
     "explanation": "Stock returns minus 10-year Treasury returns over the last 20 trading days."
    },
    {
     "key": "junk",
     "title": "Junk bond demand",
-    "score": 3.2,
-    "detail": "High-yield spread 3.85% (3-month average 3.30%)",
+    "score": 3.6,
+    "detail": "High-yield spread 3.85% (3-month average 3.31%)",
     "explanation": "The extra yield investors demand to hold high-yield bonds. A wider spread means more fear."
    }
   ]
  },
  "crypto": {
-  "score": 6.9,
-  "asOf": "2026-12-14",
+  "score": 5.9,
+  "asOf": "2026-12-15",
   "history": [
-   {
-    "date": "2025-12-13",
-    "value": 24.5
-   },
    {
     "date": "2025-12-14",
     "value": 24.7
@@ -1078,7 +1078,7 @@
    },
    {
     "date": "2025-12-16",
-    "value": 24.2
+    "value": 24.1
    },
    {
     "date": "2025-12-17",
@@ -1094,7 +1094,7 @@
    },
    {
     "date": "2025-12-20",
-    "value": 25.7
+    "value": 25.6
    },
    {
     "date": "2025-12-21",
@@ -1102,7 +1102,7 @@
    },
    {
     "date": "2025-12-22",
-    "value": 27.9
+    "value": 27.8
    },
    {
     "date": "2025-12-23",
@@ -1110,7 +1110,7 @@
    },
    {
     "date": "2025-12-24",
-    "value": 28.2
+    "value": 28.1
    },
    {
     "date": "2025-12-25",
@@ -1158,7 +1158,7 @@
    },
    {
     "date": "2026-01-05",
-    "value": 43.6
+    "value": 43.7
    },
    {
     "date": "2026-01-06",
@@ -1202,11 +1202,11 @@
    },
    {
     "date": "2026-01-16",
-    "value": 50.0
+    "value": 50.1
    },
    {
     "date": "2026-01-17",
-    "value": 49.9
+    "value": 50.0
    },
    {
     "date": "2026-01-18",
@@ -1214,7 +1214,7 @@
    },
    {
     "date": "2026-01-19",
-    "value": 47.1
+    "value": 47.2
    },
    {
     "date": "2026-01-20",
@@ -1258,11 +1258,11 @@
    },
    {
     "date": "2026-01-30",
-    "value": 33.4
+    "value": 33.3
    },
    {
     "date": "2026-01-31",
-    "value": 27.0
+    "value": 26.9
    },
    {
     "date": "2026-02-01",
@@ -1274,7 +1274,7 @@
    },
    {
     "date": "2026-02-03",
-    "value": 17.2
+    "value": 17.1
    },
    {
     "date": "2026-02-04",
@@ -1282,7 +1282,7 @@
    },
    {
     "date": "2026-02-05",
-    "value": 10.7
+    "value": 10.6
    },
    {
     "date": "2026-02-06",
@@ -1294,7 +1294,7 @@
    },
    {
     "date": "2026-02-08",
-    "value": 11.5
+    "value": 11.4
    },
    {
     "date": "2026-02-09",
@@ -1414,7 +1414,7 @@
    },
    {
     "date": "2026-03-10",
-    "value": 21.4
+    "value": 21.3
    },
    {
     "date": "2026-03-11",
@@ -2531,42 +2531,46 @@
    {
     "date": "2026-12-14",
     "value": 6.9
+   },
+   {
+    "date": "2026-12-15",
+    "value": 5.9
    }
   ],
   "signals": [
    {
     "key": "momentum",
     "title": "Bitcoin momentum",
-    "score": 8.0,
-    "detail": "Bitcoin is 36.7% below its 90-day average",
+    "score": 7.2,
+    "detail": "Bitcoin is 38.4% below its 90-day average",
     "explanation": "How far Bitcoin's price sits above or below its 90-day average."
    },
    {
     "key": "breadth",
     "title": "Market breadth",
-    "score": 7.6,
-    "detail": "Ether and Solana are 37.5% below their 90-day averages",
+    "score": 7.4,
+    "detail": "Ether and Solana are 37.9% below their 90-day averages",
     "explanation": "Whether large coins beyond Bitcoin are rising or falling too."
    },
    {
     "key": "strength",
     "title": "Price strength",
-    "score": 5.0,
-    "detail": "Bitcoin is at 5% of its 1-year range",
+    "score": 2.2,
+    "detail": "Bitcoin is at 2% of its 1-year range",
     "explanation": "Where Bitcoin sits between its lowest and highest close of the past year."
    },
    {
     "key": "funding",
     "title": "Derivatives",
-    "score": 43.6,
+    "score": 41.1,
     "detail": "Funding is negative: more traders are betting on losses",
     "explanation": "Perpetual futures funding over the last 7 days. Traders pay to hold the popular side."
    },
    {
     "key": "volatility",
     "title": "Volatility",
-    "score": 3.1,
-    "detail": "30-day volatility is 1.42× its 90-day level",
+    "score": 3.5,
+    "detail": "30-day volatility is 1.41× its 90-day level",
     "explanation": "Recent price swings compared with the last three months. Sudden turbulence means fear."
    }
   ]
