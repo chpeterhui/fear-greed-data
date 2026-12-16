@@ -1,7 +1,7 @@
 {
  "version": 1,
  "method": "2026.12",
- "generatedAt": "2026-12-16T16:37:35Z",
+ "generatedAt": "2026-12-16T21:50:03Z",
  "sources": [
   "FRED, Federal Reserve Bank of St. Louis",
   "Kraken"
@@ -1052,7 +1052,7 @@
     "key": "safehaven",
     "title": "Safe haven demand",
     "score": 2.4,
-    "detail": "Stocks trailed Treasuries by 9.5 pts over 20 days",
+    "detail": "Stocks trailed Treasuries by 9.7 pts over 20 days",
     "explanation": "Stock returns minus 10-year Treasury returns over the last 20 trading days."
    },
    {
