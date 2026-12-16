@@ -66,6 +66,7 @@ class MoodTests(unittest.TestCase):
             self.assertEqual(dates, sorted(dates))
             for s in m["signals"]:
                 self.assertTrue(s["detail"] and s["explanation"] and s["title"])
+                self.assertNotIn("VIX", s["detail"])  # no raw third-party index levels in details
                 self.assertTrue(s["score"] is None or 0 <= s["score"] <= 100)
 
     def test_crash_reads_as_fear(self):

@@ -188,7 +188,8 @@ def stocks(f: Fetcher, today: dt.date) -> dict:
     v, v50, v3 = last(vix), last(vix50), last(vxv)
     gap = last(stock20) - last(bond20)
     typical_pos = float(raw["strength"].dropna().iloc[-378:].mean())
-    typical_hy = float(hy.dropna().iloc[-63:].mean())
+    hy_gap = last(hy) / float(hy.dropna().iloc[-63:].mean()) - 1
+    # Details show only our own derived figures (percent differences), never a third-party index level.
     sigs = [
         signal("momentum", "Market momentum", scores["momentum"],
                f"S&P 500 is {pct(m)} {'above' if m >= 0 else 'below'} its 125-day average",
@@ -198,17 +199,17 @@ def stocks(f: Fetcher, today: dt.date) -> dict:
                "Where the S&P 500 sits between its lowest and highest close of the past year, compared "
                "with where it has usually been over the last 18 months."),
         signal("volatility", "Market volatility", scores["volatility"],
-               f"VIX {v:.1f} vs a 50-day average of {v50:.1f}",
+               f"Expected volatility is {pct(v / v50 - 1)} {'above' if v >= v50 else 'below'} its 50-day average",
                "Expected volatility (the VIX) compared with its own 50-day average. Higher means more fear."),
         signal("volcurve", "Near-term stress", scores["volcurve"],
-               f"1-month VIX {v:.1f} vs 3-month VIX {v3:.1f}",
+               f"Short-term expected volatility is {pct(v / v3 - 1)} {'above' if v >= v3 else 'below'} the 3-month level",
                "When short-term expected volatility rises above longer-term, traders are paying up for "
                "protection right now."),
         signal("safehaven", "Safe haven demand", scores["safehaven"],
                f"Stocks {'beat' if gap >= 0 else 'trailed'} Treasuries by {abs(gap) * 100:.1f} pts over 20 days",
                "Stock returns minus 10-year Treasury returns over the last 20 trading days."),
         signal("junk", "Junk bond demand", scores["junk"],
-               f"High-yield spread {last(hy):.2f}% (3-month average {typical_hy:.2f}%)",
+               f"High-yield spreads are {pct(hy_gap)} {'wider' if hy_gap >= 0 else 'narrower'} than their 3-month average",
                "The extra yield investors demand to hold high-yield bonds. A wider spread means more fear."),
     ]
     return {"score": round(last(composite), 1), "asOf": composite.dropna().index[-1].strftime("%Y-%m-%d"),
