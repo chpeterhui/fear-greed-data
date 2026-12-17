@@ -1,13 +1,13 @@
 {
  "version": 1,
  "method": "2026.12",
- "generatedAt": "2026-12-17T06:00:17Z",
+ "generatedAt": "2026-12-17T18:29:56Z",
  "sources": [
   "FRED, Federal Reserve Bank of St. Louis",
   "Kraken"
  ],
  "stocks": {
-  "score": 15.4,
+  "score": 17.0,
   "asOf": "2026-12-16",
   "history": [
    {
@@ -1020,7 +1020,7 @@
    },
    {
     "date": "2026-12-16",
-    "value": 15.4
+    "value": 17.0
    }
   ],
   "signals": [
@@ -1041,15 +1041,15 @@
    {
     "key": "volatility",
     "title": "Market volatility",
-    "score": 20.0,
-    "detail": "Expected volatility is 21.1% above its 50-day average",
+    "score": 30.9,
+    "detail": "Expected volatility is 13.5% above its 50-day average",
     "explanation": "Expected volatility (the VIX) compared with its own 50-day average. Higher means more fear."
    },
    {
     "key": "volcurve",
     "title": "Near-term stress",
-    "score": 13.0,
-    "detail": "Short-term expected volatility is 1.7% below the 3-month level",
+    "score": 16.5,
+    "detail": "Short-term expected volatility is 3.0% below the 3-month level",
     "explanation": "When short-term expected volatility rises above longer-term, traders are paying up for protection right now."
    },
    {
@@ -1062,8 +1062,8 @@
    {
     "key": "junk",
     "title": "Junk bond demand",
-    "score": 2.7,
-    "detail": "High-yield spreads are 17.3% wider than their 3-month average",
+    "score": 3.1,
+    "detail": "High-yield spreads are 16.7% wider than their 3-month average",
     "explanation": "The extra yield investors demand to hold high-yield bonds. A wider spread means more fear."
    }
   ]
@@ -1074,35 +1074,35 @@
   "history": [
    {
     "date": "2025-12-15",
-    "value": 23.8
+    "value": 19.1
    },
    {
     "date": "2025-12-16",
-    "value": 24.1
+    "value": 19.3
    },
    {
     "date": "2025-12-17",
-    "value": 23.2
+    "value": 18.3
    },
    {
     "date": "2025-12-18",
-    "value": 22.4
+    "value": 17.5
    },
    {
     "date": "2025-12-19",
-    "value": 23.5
+    "value": 21.3
    },
    {
     "date": "2025-12-20",
-    "value": 25.6
+    "value": 24.5
    },
    {
     "date": "2025-12-21",
-    "value": 27.0
+    "value": 26.5
    },
    {
     "date": "2025-12-22",
-    "value": 27.8
+    "value": 27.7
    },
    {
     "date": "2025-12-23",
