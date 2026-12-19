@@ -1,7 +1,7 @@
 {
  "version": 1,
  "method": "2026.12",
- "generatedAt": "2026-12-18T18:12:11Z",
+ "generatedAt": "2026-12-19T05:23:00Z",
  "sources": [
   "FRED, Federal Reserve Bank of St. Louis",
   "Kraken"
@@ -1069,20 +1069,16 @@
   ]
  },
  "crypto": {
-  "score": 5.4,
-  "asOf": "2026-12-17",
+  "score": 6.3,
+  "asOf": "2026-12-18",
   "history": [
    {
-    "date": "2025-12-16",
-    "value": 19.2
-   },
-   {
     "date": "2025-12-17",
-    "value": 18.3
+    "value": 18.2
    },
    {
     "date": "2025-12-18",
-    "value": 17.5
+    "value": 17.4
    },
    {
     "date": "2025-12-19",
@@ -1090,7 +1086,7 @@
    },
    {
     "date": "2025-12-20",
-    "value": 24.5
+    "value": 24.4
    },
    {
     "date": "2025-12-21",
@@ -1126,11 +1122,11 @@
    },
    {
     "date": "2025-12-29",
-    "value": 30.6
+    "value": 30.5
    },
    {
     "date": "2025-12-30",
-    "value": 31.2
+    "value": 31.1
    },
    {
     "date": "2025-12-31",
@@ -1218,7 +1214,7 @@
    },
    {
     "date": "2026-01-21",
-    "value": 41.1
+    "value": 41.0
    },
    {
     "date": "2026-01-22",
@@ -1250,19 +1246,19 @@
    },
    {
     "date": "2026-01-29",
-    "value": 35.8
+    "value": 35.7
    },
    {
     "date": "2026-01-30",
-    "value": 33.3
+    "value": 33.2
    },
    {
     "date": "2026-01-31",
-    "value": 26.9
+    "value": 26.8
    },
    {
     "date": "2026-02-01",
-    "value": 21.8
+    "value": 21.7
    },
    {
     "date": "2026-02-02",
@@ -1286,7 +1282,7 @@
    },
    {
     "date": "2026-02-07",
-    "value": 10.9
+    "value": 10.8
    },
    {
     "date": "2026-02-08",
@@ -1310,7 +1306,7 @@
    },
    {
     "date": "2026-02-13",
-    "value": 10.3
+    "value": 10.2
    },
    {
     "date": "2026-02-14",
@@ -1366,11 +1362,11 @@
    },
    {
     "date": "2026-02-27",
-    "value": 10.8
+    "value": 10.7
    },
    {
     "date": "2026-02-28",
-    "value": 11.0
+    "value": 10.9
    },
    {
     "date": "2026-03-01",
@@ -1402,7 +1398,7 @@
    },
    {
     "date": "2026-03-08",
-    "value": 17.2
+    "value": 17.1
    },
    {
     "date": "2026-03-09",
@@ -1426,7 +1422,7 @@
    },
    {
     "date": "2026-03-14",
-    "value": 24.8
+    "value": 24.7
    },
    {
     "date": "2026-03-15",
@@ -1446,7 +1442,7 @@
    },
    {
     "date": "2026-03-19",
-    "value": 27.6
+    "value": 27.5
    },
    {
     "date": "2026-03-20",
@@ -1462,7 +1458,7 @@
    },
    {
     "date": "2026-03-23",
-    "value": 27.0
+    "value": 26.9
    },
    {
     "date": "2026-03-24",
@@ -1482,7 +1478,7 @@
    },
    {
     "date": "2026-03-28",
-    "value": 25.6
+    "value": 25.5
    },
    {
     "date": "2026-03-29",
@@ -2539,34 +2535,38 @@
    {
     "date": "2026-12-17",
     "value": 5.4
+   },
+   {
+    "date": "2026-12-18",
+    "value": 6.3
    }
   ],
   "signals": [
    {
     "key": "momentum",
     "title": "Bitcoin momentum",
-    "score": 7.8,
-    "detail": "Bitcoin is 37.0% below its 90-day average",
+    "score": 8.7,
+    "detail": "Bitcoin is 35.3% below its 90-day average",
     "explanation": "How far Bitcoin's price sits above or below its 90-day average."
    },
    {
     "key": "breadth",
     "title": "Market breadth",
-    "score": 8.8,
-    "detail": "Ether and Solana are 35.1% below their 90-day averages",
+    "score": 10.7,
+    "detail": "Ether and Solana are 31.9% below their 90-day averages",
     "explanation": "Whether large coins beyond Bitcoin are rising or falling too."
    },
    {
     "key": "strength",
     "title": "Price strength",
-    "score": 3.2,
-    "detail": "Bitcoin is at 3% of its 1-year range",
+    "score": 5.0,
+    "detail": "Bitcoin is at 5% of its 1-year range",
     "explanation": "Where Bitcoin sits between its lowest and highest close of the past year."
    },
    {
     "key": "funding",
     "title": "Derivatives",
-    "score": 42.7,
+    "score": 45.7,
     "detail": "Funding is negative: more traders are betting on losses",
     "explanation": "Perpetual futures funding over the last 7 days. Traders pay to hold the popular side."
    },
