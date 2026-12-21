@@ -1,19 +1,15 @@
 {
  "version": 1,
  "method": "2026.12",
- "generatedAt": "2026-12-21T05:49:03Z",
+ "generatedAt": "2026-12-21T21:43:38Z",
  "sources": [
   "FRED, Federal Reserve Bank of St. Louis",
   "Kraken"
  ],
  "stocks": {
-  "score": 17.8,
-  "asOf": "2026-12-17",
+  "score": 25.6,
+  "asOf": "2026-12-18",
   "history": [
-   {
-    "date": "2025-12-16",
-    "value": 41.8
-   },
    {
     "date": "2025-12-17",
     "value": 39.1
@@ -1012,58 +1008,62 @@
    },
    {
     "date": "2026-12-15",
-    "value": 15.0
+    "value": 15.1
    },
    {
     "date": "2026-12-16",
-    "value": 17.0
+    "value": 17.4
    },
    {
     "date": "2026-12-17",
-    "value": 17.8
+    "value": 18.9
+   },
+   {
+    "date": "2026-12-18",
+    "value": 25.6
    }
   ],
   "signals": [
    {
     "key": "momentum",
     "title": "Market momentum",
-    "score": 14.1,
-    "detail": "S&P 500 is 4.6% below its 125-day average",
+    "score": 24.5,
+    "detail": "S&P 500 is 3.2% below its 125-day average",
     "explanation": "How far the S&P 500 sits above or below its average of the last 125 trading days."
    },
    {
     "key": "strength",
     "title": "Price strength",
-    "score": 0.1,
-    "detail": "S&P 500 is at 58% of its 52-week range (typically 92%)",
+    "score": 0.6,
+    "detail": "S&P 500 is at 65% of its 52-week range (typically 92%)",
     "explanation": "Where the S&P 500 sits between its lowest and highest close of the past year, compared with where it has usually been over the last 18 months."
    },
    {
     "key": "volatility",
     "title": "Market volatility",
-    "score": 60.1,
-    "detail": "Expected volatility is 3.2% below its 50-day average",
+    "score": 81.7,
+    "detail": "Expected volatility is 17.6% below its 50-day average",
     "explanation": "Expected volatility (the VIX) compared with its own 50-day average. Higher means more fear."
    },
    {
     "key": "volcurve",
     "title": "Near-term stress",
-    "score": 28.8,
-    "detail": "Short-term expected volatility is 7.4% below the 3-month level",
+    "score": 63.1,
+    "detail": "Short-term expected volatility is 14.3% below the 3-month level",
     "explanation": "When short-term expected volatility rises above longer-term, traders are paying up for protection right now."
    },
    {
     "key": "safehaven",
     "title": "Safe haven demand",
-    "score": 20.6,
-    "detail": "Stocks trailed Treasuries by 3.5 pts over 20 days",
+    "score": 56.3,
+    "detail": "Stocks beat Treasuries by 0.9 pts over 20 days",
     "explanation": "Stock returns minus 10-year Treasury returns over the last 20 trading days."
    },
    {
     "key": "junk",
     "title": "Junk bond demand",
-    "score": 10.7,
-    "detail": "High-yield spreads are 10.7% wider than their 3-month average",
+    "score": 15.3,
+    "detail": "High-yield spreads are 8.4% wider than their 3-month average",
     "explanation": "The extra yield investors demand to hold high-yield bonds. A wider spread means more fear."
    }
   ]
