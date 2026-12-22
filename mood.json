@@ -1,13 +1,13 @@
 {
  "version": 1,
  "method": "2026.12",
- "generatedAt": "2026-12-21T21:43:38Z",
+ "generatedAt": "2026-12-22T06:49:08Z",
  "sources": [
   "FRED, Federal Reserve Bank of St. Louis",
   "Kraken"
  ],
  "stocks": {
-  "score": 25.6,
+  "score": 25.7,
   "asOf": "2026-12-18",
   "history": [
    {
@@ -1020,7 +1020,7 @@
    },
    {
     "date": "2026-12-18",
-    "value": 25.6
+    "value": 25.7
    }
   ],
   "signals": [
@@ -1069,16 +1069,12 @@
   ]
  },
  "crypto": {
-  "score": 8.8,
-  "asOf": "2026-12-20",
+  "score": 9.0,
+  "asOf": "2026-12-21",
   "history": [
    {
-    "date": "2025-12-19",
-    "value": 21.1
-   },
-   {
     "date": "2025-12-20",
-    "value": 24.4
+    "value": 24.3
    },
    {
     "date": "2025-12-21",
@@ -1090,7 +1086,7 @@
    },
    {
     "date": "2025-12-23",
-    "value": 27.8
+    "value": 27.7
    },
    {
     "date": "2025-12-24",
@@ -1102,7 +1098,7 @@
    },
    {
     "date": "2025-12-26",
-    "value": 28.8
+    "value": 28.7
    },
    {
     "date": "2025-12-27",
@@ -1210,7 +1206,7 @@
    },
    {
     "date": "2026-01-22",
-    "value": 40.5
+    "value": 40.4
    },
    {
     "date": "2026-01-23",
@@ -1246,15 +1242,15 @@
    },
    {
     "date": "2026-01-31",
-    "value": 26.8
+    "value": 26.7
    },
    {
     "date": "2026-02-01",
-    "value": 21.7
+    "value": 21.6
    },
    {
     "date": "2026-02-02",
-    "value": 19.8
+    "value": 19.7
    },
    {
     "date": "2026-02-03",
@@ -1262,7 +1258,7 @@
    },
    {
     "date": "2026-02-04",
-    "value": 14.9
+    "value": 14.8
    },
    {
     "date": "2026-02-05",
@@ -1282,7 +1278,7 @@
    },
    {
     "date": "2026-02-09",
-    "value": 11.7
+    "value": 11.6
    },
    {
     "date": "2026-02-10",
@@ -1398,7 +1394,7 @@
    },
    {
     "date": "2026-03-10",
-    "value": 21.3
+    "value": 21.2
    },
    {
     "date": "2026-03-11",
@@ -1418,11 +1414,11 @@
    },
    {
     "date": "2026-03-15",
-    "value": 26.5
+    "value": 26.4
    },
    {
     "date": "2026-03-16",
-    "value": 29.3
+    "value": 29.2
    },
    {
     "date": "2026-03-17",
@@ -1474,7 +1470,7 @@
    },
    {
     "date": "2026-03-29",
-    "value": 25.1
+    "value": 25.0
    },
    {
     "date": "2026-03-30",
@@ -2539,42 +2535,46 @@
    {
     "date": "2026-12-20",
     "value": 8.8
+   },
+   {
+    "date": "2026-12-21",
+    "value": 9.0
    }
   ],
   "signals": [
    {
     "key": "momentum",
     "title": "Bitcoin momentum",
-    "score": 9.7,
-    "detail": "Bitcoin is 33.5% below its 90-day average",
+    "score": 8.8,
+    "detail": "Bitcoin is 35.1% below its 90-day average",
     "explanation": "How far Bitcoin's price sits above or below its 90-day average."
    },
    {
     "key": "breadth",
     "title": "Market breadth",
-    "score": 12.4,
-    "detail": "Ether and Solana are 29.4% below their 90-day averages",
+    "score": 11.2,
+    "detail": "Ether and Solana are 31.0% below their 90-day averages",
     "explanation": "Whether large coins beyond Bitcoin are rising or falling too."
    },
    {
     "key": "strength",
     "title": "Price strength",
-    "score": 6.3,
-    "detail": "Bitcoin is at 6% of its 1-year range",
+    "score": 3.7,
+    "detail": "Bitcoin is at 4% of its 1-year range",
     "explanation": "Where Bitcoin sits between its lowest and highest close of the past year."
    },
    {
     "key": "funding",
     "title": "Derivatives",
-    "score": 58.8,
+    "score": 63.7,
     "detail": "Funding is positive: more traders are betting on gains",
     "explanation": "Perpetual futures funding over the last 7 days. Traders pay to hold the popular side."
    },
    {
     "key": "volatility",
     "title": "Volatility",
-    "score": 2.1,
-    "detail": "30-day volatility is 1.48× its 90-day level",
+    "score": 2.5,
+    "detail": "30-day volatility is 1.47× its 90-day level",
     "explanation": "Recent price swings compared with the last three months. Sudden turbulence means fear."
    }
   ]
