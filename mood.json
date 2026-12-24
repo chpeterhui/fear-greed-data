@@ -1,13 +1,13 @@
 {
  "version": 1,
  "method": "2026.12",
- "generatedAt": "2026-12-24T06:16:43Z",
+ "generatedAt": "2026-12-24T19:34:46Z",
  "sources": [
   "FRED, Federal Reserve Bank of St. Louis",
   "Kraken"
  ],
  "stocks": {
-  "score": 33.7,
+  "score": 33.5,
   "asOf": "2026-12-23",
   "history": [
    {
@@ -1020,7 +1020,7 @@
    },
    {
     "date": "2026-12-23",
-    "value": 33.7
+    "value": 33.5
    }
   ],
   "signals": [
@@ -1041,15 +1041,15 @@
    {
     "key": "volatility",
     "title": "Market volatility",
-    "score": 82.4,
-    "detail": "Expected volatility is 18.2% below its 50-day average",
+    "score": 90.0,
+    "detail": "Expected volatility is 26.0% below its 50-day average",
     "explanation": "Expected volatility (the VIX) compared with its own 50-day average. Higher means more fear."
    },
    {
     "key": "volcurve",
     "title": "Near-term stress",
-    "score": 59.6,
-    "detail": "Short-term expected volatility is 13.8% below the 3-month level",
+    "score": 91.1,
+    "detail": "Short-term expected volatility is 18.2% below the 3-month level",
     "explanation": "When short-term expected volatility rises above longer-term, traders are paying up for protection right now."
    },
    {
@@ -1062,8 +1062,8 @@
    {
     "key": "junk",
     "title": "Junk bond demand",
-    "score": 23.6,
-    "detail": "High-yield spreads are 5.1% wider than their 3-month average",
+    "score": 27.5,
+    "detail": "High-yield spreads are 4.2% wider than their 3-month average",
     "explanation": "The extra yield investors demand to hold high-yield bonds. A wider spread means more fear."
    }
   ]
