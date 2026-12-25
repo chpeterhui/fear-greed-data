@@ -1,7 +1,7 @@
 {
  "version": 1,
  "method": "2026.12",
- "generatedAt": "2026-12-24T19:34:46Z",
+ "generatedAt": "2026-12-25T06:16:57Z",
  "sources": [
   "FRED, Federal Reserve Bank of St. Louis",
   "Kraken"
@@ -1069,13 +1069,9 @@
   ]
  },
  "crypto": {
-  "score": 11.5,
-  "asOf": "2026-12-23",
+  "score": 13.0,
+  "asOf": "2026-12-24",
   "history": [
-   {
-    "date": "2025-12-22",
-    "value": 27.5
-   },
    {
     "date": "2025-12-23",
     "value": 27.7
@@ -1102,7 +1098,7 @@
    },
    {
     "date": "2025-12-29",
-    "value": 30.5
+    "value": 30.4
    },
    {
     "date": "2025-12-30",
@@ -1186,7 +1182,7 @@
    },
    {
     "date": "2026-01-19",
-    "value": 47.2
+    "value": 47.1
    },
    {
     "date": "2026-01-20",
@@ -1246,7 +1242,7 @@
    },
    {
     "date": "2026-02-03",
-    "value": 16.9
+    "value": 16.8
    },
    {
     "date": "2026-02-04",
@@ -1390,7 +1386,7 @@
    },
    {
     "date": "2026-03-11",
-    "value": 22.4
+    "value": 22.3
    },
    {
     "date": "2026-03-12",
@@ -1466,11 +1462,11 @@
    },
    {
     "date": "2026-03-30",
-    "value": 25.4
+    "value": 25.3
    },
    {
     "date": "2026-03-31",
-    "value": 26.5
+    "value": 26.4
    },
    {
     "date": "2026-04-01",
@@ -2539,34 +2535,38 @@
    {
     "date": "2026-12-23",
     "value": 11.5
+   },
+   {
+    "date": "2026-12-24",
+    "value": 13.0
    }
   ],
   "signals": [
    {
     "key": "momentum",
     "title": "Bitcoin momentum",
-    "score": 11.0,
-    "detail": "Bitcoin is 31.4% below its 90-day average",
+    "score": 13.5,
+    "detail": "Bitcoin is 27.8% below its 90-day average",
     "explanation": "How far Bitcoin's price sits above or below its 90-day average."
    },
    {
     "key": "breadth",
     "title": "Market breadth",
-    "score": 13.0,
-    "detail": "Ether and Solana are 28.5% below their 90-day averages",
+    "score": 15.1,
+    "detail": "Ether and Solana are 25.9% below their 90-day averages",
     "explanation": "Whether large coins beyond Bitcoin are rising or falling too."
    },
    {
     "key": "strength",
     "title": "Price strength",
-    "score": 7.4,
-    "detail": "Bitcoin is at 7% of its 1-year range",
+    "score": 11.4,
+    "detail": "Bitcoin is at 11% of its 1-year range",
     "explanation": "Where Bitcoin sits between its lowest and highest close of the past year."
    },
    {
     "key": "funding",
     "title": "Derivatives",
-    "score": 72.5,
+    "score": 73.6,
     "detail": "Funding is positive: more traders are betting on gains",
     "explanation": "Perpetual futures funding over the last 7 days. Traders pay to hold the popular side."
    },
