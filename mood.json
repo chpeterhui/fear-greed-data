@@ -1,7 +1,7 @@
 {
  "version": 1,
  "method": "2026.12",
- "generatedAt": "2026-12-27T05:54:51Z",
+ "generatedAt": "2026-12-28T06:49:41Z",
  "sources": [
   "FRED, Federal Reserve Bank of St. Louis",
   "Kraken"
@@ -1069,13 +1069,9 @@
   ]
  },
  "crypto": {
-  "score": 14.1,
-  "asOf": "2026-12-26",
+  "score": 13.9,
+  "asOf": "2026-12-27",
   "history": [
-   {
-    "date": "2025-12-25",
-    "value": 27.8
-   },
    {
     "date": "2025-12-26",
     "value": 28.7
@@ -1098,7 +1094,7 @@
    },
    {
     "date": "2025-12-31",
-    "value": 32.2
+    "value": 32.1
    },
    {
     "date": "2026-01-01",
@@ -1198,7 +1194,7 @@
    },
    {
     "date": "2026-01-25",
-    "value": 37.8
+    "value": 37.7
    },
    {
     "date": "2026-01-26",
@@ -1206,11 +1202,11 @@
    },
    {
     "date": "2026-01-27",
-    "value": 39.2
+    "value": 39.1
    },
    {
     "date": "2026-01-28",
-    "value": 39.7
+    "value": 39.6
    },
    {
     "date": "2026-01-29",
@@ -2539,41 +2535,45 @@
    {
     "date": "2026-12-26",
     "value": 14.1
+   },
+   {
+    "date": "2026-12-27",
+    "value": 13.9
    }
   ],
   "signals": [
    {
     "key": "momentum",
     "title": "Bitcoin momentum",
-    "score": 14.3,
-    "detail": "Bitcoin is 26.8% below its 90-day average",
+    "score": 14.6,
+    "detail": "Bitcoin is 26.5% below its 90-day average",
     "explanation": "How far Bitcoin's price sits above or below its 90-day average."
    },
    {
     "key": "breadth",
     "title": "Market breadth",
-    "score": 15.7,
-    "detail": "Ether and Solana are 25.2% below their 90-day averages",
+    "score": 16.1,
+    "detail": "Ether and Solana are 24.8% below their 90-day averages",
     "explanation": "Whether large coins beyond Bitcoin are rising or falling too."
    },
    {
     "key": "strength",
     "title": "Price strength",
-    "score": 11.6,
+    "score": 11.5,
     "detail": "Bitcoin is at 12% of its 1-year range",
     "explanation": "Where Bitcoin sits between its lowest and highest close of the past year."
    },
    {
     "key": "funding",
     "title": "Derivatives",
-    "score": 66.6,
+    "score": 62.7,
     "detail": "Funding is positive: more traders are betting on gains",
     "explanation": "Perpetual futures funding over the last 7 days. Traders pay to hold the popular side."
    },
    {
     "key": "volatility",
     "title": "Volatility",
-    "score": 2.5,
+    "score": 2.6,
     "detail": "30-day volatility is 1.49× its 90-day level",
     "explanation": "Recent price swings compared with the last three months. Sudden turbulence means fear."
    }
