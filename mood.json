@@ -1,14 +1,14 @@
 {
  "version": 1,
  "method": "2026.12",
- "generatedAt": "2026-12-29T20:51:34Z",
+ "generatedAt": "2026-12-30T06:41:59Z",
  "sources": [
   "FRED, Federal Reserve Bank of St. Louis",
   "Kraken"
  ],
  "stocks": {
-  "score": 35.7,
-  "asOf": "2026-12-28",
+  "score": 34.4,
+  "asOf": "2026-12-29",
   "history": [
    {
     "date": "2025-12-29",
@@ -1008,66 +1008,66 @@
    },
    {
     "date": "2026-12-24",
-    "value": 40.0
+    "value": 40.1
    },
    {
     "date": "2026-12-28",
-    "value": 35.7
+    "value": 35.8
+   },
+   {
+    "date": "2026-12-29",
+    "value": 34.4
    }
   ],
   "signals": [
    {
     "key": "momentum",
     "title": "Market momentum",
-    "score": 43.7,
-    "detail": "S&P 500 is 1.7% below its 125-day average",
+    "score": 40.9,
+    "detail": "S&P 500 is 2.0% below its 125-day average",
     "explanation": "How far the S&P 500 sits above or below its average of the last 125 trading days."
    },
    {
     "key": "strength",
     "title": "Price strength",
-    "score": 4.6,
-    "detail": "S&P 500 is at 73% of its 52-week range (typically 92%)",
+    "score": 3.4,
+    "detail": "S&P 500 is at 71% of its 52-week range (typically 92%)",
     "explanation": "Where the S&P 500 sits between its lowest and highest close of the past year, compared with where it has usually been over the last 18 months."
    },
    {
     "key": "volatility",
     "title": "Market volatility",
-    "score": 90.6,
-    "detail": "Expected volatility is 27.0% below its 50-day average",
+    "score": 90.3,
+    "detail": "Expected volatility is 26.6% below its 50-day average",
     "explanation": "Expected volatility (the VIX) compared with its own 50-day average. Higher means more fear."
    },
    {
     "key": "volcurve",
     "title": "Near-term stress",
-    "score": 74.6,
+    "score": 74.5,
     "detail": "Short-term expected volatility is 15.5% below the 3-month level",
     "explanation": "When short-term expected volatility rises above longer-term, traders are paying up for protection right now."
    },
    {
     "key": "safehaven",
     "title": "Safe haven demand",
-    "score": 61.1,
-    "detail": "Stocks beat Treasuries by 2.1 pts over 20 days",
+    "score": 54.8,
+    "detail": "Stocks beat Treasuries by 1.1 pts over 20 days",
     "explanation": "Stock returns minus 10-year Treasury returns over the last 20 trading days."
    },
    {
     "key": "junk",
     "title": "Junk bond demand",
-    "score": 33.6,
-    "detail": "High-yield spreads are 2.8% wider than their 3-month average",
+    "score": 34.4,
+    "detail": "High-yield spreads are 2.6% wider than their 3-month average",
     "explanation": "The extra yield investors demand to hold high-yield bonds. A wider spread means more fear."
    }
   ]
  },
  "crypto": {
-  "score": 13.6,
-  "asOf": "2026-12-28",
+  "score": 12.7,
+  "asOf": "2026-12-29",
   "history": [
-   {
-    "date": "2025-12-27",
-    "value": 29.6
-   },
    {
     "date": "2025-12-28",
     "value": 30.3
@@ -1218,7 +1218,7 @@
    },
    {
     "date": "2026-02-03",
-    "value": 16.8
+    "value": 16.9
    },
    {
     "date": "2026-02-04",
@@ -1370,7 +1370,7 @@
    },
    {
     "date": "2026-03-13",
-    "value": 24.1
+    "value": 24.0
    },
    {
     "date": "2026-03-14",
@@ -2531,41 +2531,45 @@
    {
     "date": "2026-12-28",
     "value": 13.6
+   },
+   {
+    "date": "2026-12-29",
+    "value": 12.7
    }
   ],
   "signals": [
    {
     "key": "momentum",
     "title": "Bitcoin momentum",
-    "score": 14.6,
-    "detail": "Bitcoin is 26.5% below its 90-day average",
+    "score": 13.8,
+    "detail": "Bitcoin is 27.5% below its 90-day average",
     "explanation": "How far Bitcoin's price sits above or below its 90-day average."
    },
    {
     "key": "breadth",
     "title": "Market breadth",
-    "score": 16.6,
-    "detail": "Ether and Solana are 24.2% below their 90-day averages",
+    "score": 15.9,
+    "detail": "Ether and Solana are 25.0% below their 90-day averages",
     "explanation": "Whether large coins beyond Bitcoin are rising or falling too."
    },
    {
     "key": "strength",
     "title": "Price strength",
-    "score": 11.0,
-    "detail": "Bitcoin is at 11% of its 1-year range",
+    "score": 9.3,
+    "detail": "Bitcoin is at 9% of its 1-year range",
     "explanation": "Where Bitcoin sits between its lowest and highest close of the past year."
    },
    {
     "key": "funding",
     "title": "Derivatives",
-    "score": 59.4,
+    "score": 53.7,
     "detail": "Funding is positive: more traders are betting on gains",
     "explanation": "Perpetual futures funding over the last 7 days. Traders pay to hold the popular side."
    },
    {
     "key": "volatility",
     "title": "Volatility",
-    "score": 2.7,
+    "score": 2.8,
     "detail": "30-day volatility is 1.49× its 90-day level",
     "explanation": "Recent price swings compared with the last three months. Sudden turbulence means fear."
    }
